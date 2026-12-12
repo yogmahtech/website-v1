@@ -1,0 +1,1804 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YogMahTech Software Solutions | Web, Mobile &amp; ERP Engineering</title>
+  <meta name="description" content="YogMahTech is a software engineering studio that designs and builds progressive web apps, custom software, mobile apps, UI/UX, and ERP systems for growing businesses.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#F6F7FD">
+  <meta name="author" content="YogMahTech Software Solutions">
+  <link rel="canonical" href="https://www.yogmahtech.com/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="YogMahTech Software Solutions">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://www.yogmahtech.com/">
+  <meta property="og:title" content="YogMahTech Software Solutions | Web, Mobile &amp; ERP Engineering">
+  <meta property="og:description" content="Where bold ideas become intelligent software — progressive web apps, custom platforms, mobile apps, UI/UX, and ERP systems engineered by YogMahTech.">
+  <meta property="og:image" content="https://www.yogmahtech.com/assets/og-image.jpg">
+  <meta property="og:image:alt" content="YogMahTech team collaborating on software projects">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="YogMahTech Software Solutions | Web, Mobile &amp; ERP Engineering">
+  <meta name="twitter:description" content="Software engineering studio for progressive web apps, custom software, mobile apps, UI/UX, and ERP systems.">
+  <meta name="twitter:image" content="https://www.yogmahtech.com/assets/og-image.jpg">
+  <meta name="twitter:image:alt" content="YogMahTech team collaborating on software projects">
+
+  <link rel="icon" type="image/png" href="./assets/favicon.png" sizes="200x200">
+  <link rel="apple-touch-icon" href="./assets/logo-256.png">
+  <link rel="manifest" href="./site.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.yogmahtech.com/#organization",
+        "name": "YogMahTech Software Solutions",
+        "url": "https://www.yogmahtech.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.yogmahtech.com/assets/logo-256.png"
+        },
+        "email": "yogmahtech@gmail.com",
+        "telephone": "+91-91731-90720",
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "customer service",
+            "email": "yogmahtech@gmail.com",
+            "telephone": "+91-91731-90720",
+            "availableLanguage": ["English"]
+          }
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.yogmahtech.com/#website",
+        "name": "YogMahTech Software Solutions",
+        "url": "https://www.yogmahtech.com/",
+        "description": "Software engineering studio designing and building progressive web apps, custom software, mobile apps, UI/UX and ERP systems.",
+        "publisher": { "@id": "https://www.yogmahtech.com/#organization" },
+        "inLanguage": "en"
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://www.yogmahtech.com/#service",
+        "name": "YogMahTech Software Solutions",
+        "url": "https://www.yogmahtech.com/",
+        "image": "https://www.yogmahtech.com/assets/og-image.jpg",
+        "description": "Software engineering studio offering progressive web apps, custom software development, IT consulting, mobile app development, UI/UX design, and custom ERP solutions.",
+        "email": "yogmahtech@gmail.com",
+        "telephone": "+91-91731-90720",
+        "provider": { "@id": "https://www.yogmahtech.com/#organization" },
+        "areaServed": "Worldwide",
+        "serviceType": [
+          "Progressive Web Apps",
+          "Software Development",
+          "IT Consulting",
+          "Mobile App Development",
+          "UI/UX Design",
+          "Custom ERP Solutions"
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    /* ============ RESET & BASE ============ */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    :root {
+      --bg: #F6F7FD;
+      --surface: rgba(255, 255, 255, 0.66);
+      --surface-solid: #FFFFFF;
+      --border: rgba(16, 20, 43, 0.09);
+      --border-strong: rgba(16, 20, 43, 0.16);
+
+      --ink: #10142B;
+      --ink-muted: #5D6489;
+      --ink-faint: #9098B8;
+
+      --violet: #6D5AFF;
+      --violet-deep: #4A32E8;
+      --violet-soft: rgba(109, 90, 255, 0.12);
+
+      --azure: #17B4FF;
+      --azure-soft: rgba(23, 180, 255, 0.12);
+
+      --pink: #FF5FA8;
+      --pink-soft: rgba(255, 95, 168, 0.12);
+
+      --font-display: 'Sora', sans-serif;
+      --font-body: 'Manrope', sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+
+      --r-sm: 10px;
+      --r-md: 14px;
+      --r-lg: 22px;
+      --r-xl: 30px;
+
+      --shadow-glass: 0 20px 60px rgba(16, 20, 43, 0.10), 0 4px 18px rgba(16, 20, 43, 0.06);
+      --shadow-violet: 0 16px 40px rgba(74, 50, 232, 0.28);
+    }
+
+    body {
+      font-family: var(--font-body);
+      overflow-x: hidden;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      position: relative;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--violet-deep);
+      outline-offset: 3px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    /* ============ WHOLE-PAGE BACKGROUND ATMOSPHERE ============ */
+    /* One fixed layer behind the entire page — sections stay transparent
+       so there are no seams between them as you scroll. */
+    .atmosphere {
+      position: fixed;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+
+    .atmosphere .blob {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(110px);
+      animation: drift 20s ease-in-out infinite;
+      will-change: transform;
+    }
+
+    .atmosphere .b1 {
+      width: 620px;
+      height: 620px;
+      top: -14%;
+      left: -10%;
+      background: var(--violet);
+      opacity: 0.26;
+    }
+
+    .atmosphere .b2 {
+      width: 560px;
+      height: 560px;
+      top: 18%;
+      right: -14%;
+      background: var(--azure);
+      opacity: 0.2;
+      animation-delay: -5s;
+    }
+
+    .atmosphere .b3 {
+      width: 520px;
+      height: 520px;
+      bottom: 8%;
+      left: 22%;
+      background: var(--pink);
+      opacity: 0.16;
+      animation-delay: -11s;
+    }
+
+    .atmosphere .b4 {
+      width: 460px;
+      height: 460px;
+      bottom: -16%;
+      right: 12%;
+      background: var(--azure);
+      opacity: 0.14;
+      animation-delay: -15s;
+    }
+
+    .atmosphere .grain {
+      position: absolute;
+      inset: -10%;
+      opacity: 0.035;
+      mix-blend-mode: overlay;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    @keyframes drift {
+
+      0%,
+      100% {
+        transform: translate(0, 0) scale(1);
+      }
+
+      50% {
+        transform: translate(26px, -24px) scale(1.06);
+      }
+    }
+
+    /* footer keeps its own small accent glow since it's an intentionally
+       distinct dark bookend, not part of the light-page atmosphere */
+    .mesh {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(90px);
+      pointer-events: none;
+    }
+
+    /* ============ UTILITIES ============ */
+    .grad-text {
+      background: linear-gradient(100deg, var(--violet-deep) 15%, var(--azure) 55%, var(--pink) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--violet-deep);
+      font-weight: 500;
+      margin-bottom: 1.2rem;
+    }
+
+    .eyebrow::before {
+      content: '';
+      width: 22px;
+      height: 2px;
+      background: linear-gradient(90deg, var(--violet-deep), var(--azure));
+      display: inline-block;
+    }
+
+    .chip {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--violet-deep);
+      background: var(--violet-soft);
+      border: 1px solid rgba(74, 32, 232, 0.18);
+      padding: 0.35rem 0.75rem;
+      border-radius: var(--r-sm);
+      display: inline-block;
+    }
+
+    .glass {
+      background: var(--surface);
+      backdrop-filter: blur(20px) saturate(160%);
+      -webkit-backdrop-filter: blur(20px) saturate(160%);
+      border: 1px solid var(--border);
+      border-radius: var(--r-lg);
+      box-shadow: var(--shadow-glass);
+    }
+
+    .btn-primary,
+    .btn-secondary,
+    .cta-header {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      text-decoration: none;
+      font-weight: 700;
+      font-family: var(--font-body);
+      transition: all 0.25s ease;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn-primary {
+      padding: 1.05rem 2rem;
+      background: var(--violet-deep);
+      color: #fff;
+      border-radius: var(--r-md);
+      font-size: 1.02rem;
+      box-shadow: var(--shadow-violet);
+    }
+
+    .btn-primary:hover {
+      background: #3A24C4;
+      transform: translateY(-2px);
+      box-shadow: 0 20px 46px rgba(74, 50, 232, 0.38);
+    }
+
+    .btn-secondary {
+      padding: 1.05rem 2rem;
+      background: rgba(255, 255, 255, 0.55);
+      backdrop-filter: blur(12px);
+      color: var(--ink);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--r-md);
+      font-size: 1.02rem;
+    }
+
+    .btn-secondary:hover {
+      background: #fff;
+      border-color: var(--violet-deep);
+      color: var(--violet-deep);
+      transform: translateY(-2px);
+    }
+
+    .btn-primary svg,
+    .btn-secondary svg {
+      width: 18px;
+      height: 18px;
+      transition: transform 0.25s ease;
+    }
+
+    .btn-primary:hover svg {
+      transform: translateX(3px);
+    }
+
+    /* shine sweep hover, used on glass cards */
+    .shine {
+      position: relative;
+      overflow: hidden;
+    }
+
+    .shine::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -60%;
+      width: 40%;
+      height: 100%;
+      background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.65), transparent);
+      transform: skewX(-20deg);
+      transition: left 0.7s ease;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .shine:hover::before {
+      left: 130%;
+    }
+
+    /* scroll reveal (progressive enhancement) */
+    .js .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+      transition-delay: var(--reveal-delay, 0ms);
+    }
+
+    .js .reveal.in-view {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .js .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+    }
+
+    /* ============ HEADER ============ */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(246, 247, 253, 0.78);
+      backdrop-filter: blur(18px) saturate(160%);
+      padding: 0.8rem 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .logo img {
+      height: 42px;
+      width: auto;
+      filter: drop-shadow(0 2px 4px rgba(16, 20, 43, 0.12));
+    }
+
+    .logo a {
+      display: inline-flex;
+      text-decoration: none;
+    }
+
+    nav {
+      display: flex;
+      gap: 2.6rem;
+      align-items: center;
+    }
+
+    nav a {
+      color: var(--ink);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.96rem;
+      position: relative;
+      transition: color 0.3s;
+    }
+
+    nav a:not(.cta-header)::after {
+      content: '';
+      position: absolute;
+      bottom: -6px;
+      left: 0;
+      width: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--violet-deep), var(--azure));
+      transition: width 0.3s;
+    }
+
+    nav a:not(.cta-header):hover {
+      color: var(--violet-deep);
+    }
+
+    nav a:not(.cta-header):hover::after {
+      width: 100%;
+    }
+
+    .cta-header {
+      padding: 0.65rem 1.4rem;
+      background: var(--violet-deep);
+      color: #fff;
+      border-radius: var(--r-md);
+      font-size: 0.92rem;
+      box-shadow: 0 8px 22px rgba(74, 50, 232, 0.3);
+    }
+
+    .cta-header:hover {
+      background: #3A24C4;
+      transform: translateY(-2px);
+    }
+
+    .menu-toggle {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      background: none;
+      border: none;
+    }
+
+    .menu-toggle span {
+      width: 26px;
+      height: 2px;
+      background: var(--ink);
+      border-radius: 2px;
+      transition: 0.3s;
+    }
+
+    /* ============ HERO ============ */
+    #home {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 3rem;
+      align-items: center;
+      padding: 150px 6% 100px;
+      position: relative;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-content h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.5rem, 4.2vw + 1rem, 4.2rem);
+      font-weight: 700;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+      margin-bottom: 1.4rem;
+      color: var(--ink);
+    }
+
+    .hero-content p {
+      font-size: 1.15rem;
+      color: var(--ink-muted);
+      line-height: 1.8;
+      margin-bottom: 2rem;
+      max-width: 540px;
+    }
+
+    .capability-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 2.4rem;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 1.1rem;
+      flex-wrap: wrap;
+    }
+
+    /* hero visual: dashboard + floating photo */
+    .hero-visual {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      justify-content: center;
+    }
+
+    .shape3d {
+      position: absolute;
+      top: -78px;
+      right: 4px;
+      width: 260px;
+      height: 260px;
+      z-index: 1;
+      pointer-events: none;
+      filter: drop-shadow(0 18px 40px rgba(74, 50, 232, 0.28));
+    }
+
+    .shape3d::before {
+      content: '';
+      position: absolute;
+      inset: 18%;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(109, 90, 255, 0.35) 0%, rgba(23, 180, 255, 0.12) 45%, transparent 70%);
+      animation: crystalGlow 5.5s ease-in-out infinite;
+      z-index: -1;
+    }
+
+    @keyframes crystalGlow {
+      0%, 100% { opacity: 0.55; transform: scale(0.92); }
+      50% { opacity: 1; transform: scale(1.08); }
+    }
+
+    .shape3d canvas {
+      width: 100% !important;
+      height: 100% !important;
+      display: block;
+    }
+
+    .hero-visual::after {
+      content: '';
+      position: absolute;
+      width: 70%;
+      height: 70%;
+      top: 10%;
+      left: 15%;
+      background: radial-gradient(circle, rgba(23, 180, 255, 0.16), transparent 68%);
+      filter: blur(40px);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .dashboard {
+      width: 100%;
+      max-width: 440px;
+      padding: 1.7rem 1.7rem 1.9rem;
+      position: relative;
+      z-index: 2;
+      transition: transform 0.15s ease;
+      transform-style: preserve-3d;
+    }
+
+    .dash-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.6rem;
+    }
+
+    .dash-eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      color: var(--ink-faint);
+      text-transform: uppercase;
+    }
+
+    .dash-live {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+    }
+
+    .dash-live .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--azure);
+      box-shadow: 0 0 0 rgba(23, 180, 255, 0.6);
+      animation: pulse 2s infinite;
+    }
+
+    .dash-ring {
+      position: relative;
+      width: 148px;
+      height: 148px;
+      margin: 0 auto 1.6rem;
+    }
+
+    .ring-svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .ring-track {
+      fill: none;
+      stroke: rgba(16, 20, 43, 0.08);
+      stroke-width: 10;
+    }
+
+    .ring-progress {
+      fill: none;
+      stroke: url(#ringGrad);
+      stroke-width: 10;
+      stroke-linecap: round;
+      stroke-dasharray: 364.4;
+      stroke-dashoffset: 364.4;
+      transform-origin: 74px 74px;
+      transform: rotate(-90deg);
+      animation: ringFill 1.8s 0.5s cubic-bezier(0.22, 0.9, 0.32, 1) forwards;
+    }
+
+    @keyframes ringFill {
+      to {
+        stroke-dashoffset: 29.2;
+      }
+    }
+
+    .dash-ring-label {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .dash-ring-label strong {
+      font-family: var(--font-display);
+      font-size: 1.7rem;
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    .dash-ring-label span {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-top: 0.2rem;
+    }
+
+    .dash-chips {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem;
+      margin-bottom: 1.6rem;
+    }
+
+    .dash-bars {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 0.4rem;
+      height: 44px;
+      padding: 0 0.4rem;
+      border-top: 1px solid var(--border);
+      padding-top: 1rem;
+    }
+
+    .dash-bars i {
+      flex: 1;
+      display: block;
+      border-radius: 4px 4px 0 0;
+      background: linear-gradient(180deg, var(--azure), var(--violet-deep));
+      height: 0;
+      animation: growBar 1s ease forwards;
+      animation-delay: calc(var(--i) * 0.08s + 1.4s);
+    }
+
+    @keyframes growBar {
+      to {
+        height: var(--h);
+      }
+    }
+
+    @keyframes pulse {
+      0% {
+        box-shadow: 0 0 0 0 rgba(23, 180, 255, 0.5);
+      }
+
+      70% {
+        box-shadow: 0 0 0 8px rgba(23, 180, 255, 0);
+      }
+
+      100% {
+        box-shadow: 0 0 0 0 rgba(23, 180, 255, 0);
+      }
+    }
+
+    .hero-photo {
+      position: absolute;
+      bottom: -40px;
+      left: -44px;
+      width: 176px;
+      height: 138px;
+      border-radius: var(--r-md);
+      overflow: hidden;
+      transform: rotate(-5deg);
+      z-index: 3;
+      border: 1px solid rgba(255, 255, 255, 0.7);
+      box-shadow: var(--shadow-glass);
+    }
+
+    .hero-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: saturate(1.05) contrast(1.02);
+    }
+
+    /* ============ SECTION HEADERS ============ */
+    .section-header {
+      text-align: center;
+      margin-bottom: 3.5rem;
+      max-width: 720px;
+      margin-left: auto;
+      margin-right: auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .section-header .eyebrow {
+      justify-content: center;
+    }
+
+    .section-header h2 {
+      font-family: var(--font-display);
+      font-size: clamp(2.1rem, 2.6vw + 1rem, 3rem);
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin-bottom: 1rem;
+      color: var(--ink);
+    }
+
+    .section-header p {
+      font-size: 1.1rem;
+      color: var(--ink-muted);
+    }
+
+    /* ============ SERVICES ============ */
+    #services {
+      padding: 110px 6%;
+      background: transparent;
+      position: relative;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.8rem;
+      max-width: 1300px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .service-card {
+      overflow: hidden;
+      transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .service-card:hover {
+      transform: translateY(-8px);
+      border-color: rgba(74, 32, 232, 0.28);
+      box-shadow: 0 26px 60px rgba(74, 50, 232, 0.16);
+    }
+
+    .service-card .ph {
+      height: 190px;
+      overflow: hidden;
+      border-radius: var(--r-lg) var(--r-lg) 0 0;
+    }
+
+    .service-card .ph img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+      aspect-ratio: 16 / 10;
+    }
+
+    .service-card:hover .ph img {
+      transform: scale(1.06);
+    }
+
+    .service-content {
+      padding: 1.8rem;
+    }
+
+    .service-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: var(--r-sm);
+      background: linear-gradient(135deg, var(--violet-soft), var(--azure-soft));
+      border: 1px solid rgba(74, 32, 232, 0.16);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.1rem;
+    }
+
+    .service-icon svg {
+      width: 21px;
+      height: 21px;
+      color: var(--violet-deep);
+    }
+
+    .service-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.28rem;
+      color: var(--ink);
+      margin-bottom: 0.7rem;
+      font-weight: 700;
+    }
+
+    .service-card p {
+      color: var(--ink-muted);
+      line-height: 1.7;
+      font-size: 0.98rem;
+    }
+
+    /* ============ WHY US ============ */
+    #why-us {
+      padding: 110px 6%;
+      background: transparent;
+      position: relative;
+    }
+
+    .why-us-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .why-us-content {
+      text-align: center;
+      margin-bottom: 4rem;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .why-us-content .eyebrow {
+      justify-content: center;
+    }
+
+    .why-us-content h2 {
+      font-family: var(--font-display);
+      font-size: clamp(2.1rem, 2.6vw + 1rem, 3rem);
+      font-weight: 700;
+      margin-bottom: 1.6rem;
+      color: var(--ink);
+    }
+
+    .why-us-content p {
+      font-size: 1.08rem;
+      line-height: 1.85;
+      margin: 0 auto 1.2rem;
+      color: var(--ink-muted);
+    }
+
+    .trust-features {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.8rem;
+      margin-top: 3.5rem;
+    }
+
+    .trust-card {
+      padding: 2.4rem 1.8rem;
+      transition: all 0.3s;
+    }
+
+    .trust-card:hover {
+      transform: translateY(-8px);
+      border-color: rgba(74, 32, 232, 0.28);
+      box-shadow: 0 26px 60px rgba(74, 50, 232, 0.16);
+    }
+
+    .trust-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: var(--r-md);
+      background: linear-gradient(135deg, var(--violet-soft), var(--pink-soft));
+      border: 1px solid rgba(74, 32, 232, 0.16);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.3rem;
+    }
+
+    .trust-icon svg {
+      width: 26px;
+      height: 26px;
+      color: var(--violet-deep);
+    }
+
+    .trust-card .chip {
+      margin-bottom: 0.9rem;
+    }
+
+    .trust-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      margin-bottom: 0.8rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .trust-card p {
+      font-size: 0.98rem;
+      color: var(--ink-muted);
+      line-height: 1.7;
+    }
+
+    /* ============ CONTACT ============ */
+    #contact {
+      padding: 110px 6%;
+      background: transparent;
+      position: relative;
+    }
+
+    .contact-header {
+      text-align: center;
+      margin-bottom: 3.2rem;
+    }
+
+    .contact-header .eyebrow {
+      justify-content: center;
+    }
+
+    .contact-header h2 {
+      font-family: var(--font-display);
+      font-size: clamp(2.1rem, 2.6vw + 1rem, 3rem);
+      font-weight: 700;
+      margin-bottom: 1rem;
+      color: var(--ink);
+    }
+
+    .contact-header p {
+      font-size: 1.1rem;
+      color: var(--ink-muted);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.6rem;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .contact-card {
+      padding: 2.2rem 1.8rem;
+      text-align: center;
+      transition: all 0.3s;
+    }
+
+    .contact-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(74, 32, 232, 0.28);
+      box-shadow: 0 22px 50px rgba(74, 50, 232, 0.16);
+    }
+
+    .contact-icon {
+      width: 50px;
+      height: 50px;
+      border-radius: var(--r-md);
+      background: linear-gradient(135deg, var(--violet-soft), var(--azure-soft));
+      border: 1px solid rgba(74, 32, 232, 0.16);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1.1rem;
+    }
+
+    .contact-icon svg {
+      width: 24px;
+      height: 24px;
+      color: var(--violet-deep);
+    }
+
+    .contact-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      color: var(--ink);
+      margin-bottom: 0.6rem;
+      font-weight: 700;
+    }
+
+    .contact-card a {
+      color: var(--ink-muted);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.98rem;
+      transition: color 0.25s;
+    }
+
+    .contact-card a:hover {
+      color: var(--violet-deep);
+    }
+
+    /* ============ FOOTER ============ */
+    footer {
+      background: transparent;
+      color: var(--ink);
+      padding: 4rem 6% 1.5rem;
+      position: relative;
+      border-top: 1px solid var(--border);
+    }
+
+    .footer-brand .logo {
+      margin-bottom: 1.2rem;
+    }
+
+    .footer-brand .brand-name {
+      color: var(--ink);
+      margin-bottom: 0.8rem;
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 700;
+    }
+
+    .footer-brand p {
+      color: var(--ink-muted);
+      line-height: 1.8;
+      max-width: 480px;
+    }
+
+    .footer-content {
+      max-width: 1300px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 3rem;
+      margin-bottom: 2.5rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .footer-nav,
+    .footer-connect {
+      text-align: left;
+    }
+
+    .footer-nav .footer-heading,
+    .footer-connect .footer-heading {
+      color: var(--ink);
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      margin-bottom: 1.1rem;
+      font-weight: 700;
+    }
+
+    .footer-nav ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.7rem;
+    }
+
+    .footer-nav a {
+      color: var(--ink-muted);
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.25s;
+    }
+
+    .footer-nav a:hover {
+      color: var(--violet-deep);
+    }
+
+    .footer-connect p {
+      color: var(--ink-muted);
+      font-size: 0.95rem;
+      line-height: 1.7;
+      margin-bottom: 0.55rem;
+    }
+
+    .footer-connect a {
+      color: var(--violet-deep);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .footer-connect a:hover {
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      padding-top: 1.8rem;
+      border-top: 1px solid var(--border);
+      color: var(--ink-muted);
+      font-size: 0.88rem;
+      font-family: var(--font-mono);
+      max-width: 1300px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* ============ WHATSAPP FLOAT ============ */
+    .wa-float {
+      position: fixed;
+      bottom: 26px;
+      right: 26px;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: var(--violet-deep);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 900;
+      box-shadow: var(--shadow-violet);
+      text-decoration: none;
+      animation: pulse 2.6s infinite;
+    }
+
+    .wa-float svg {
+      width: 27px;
+      height: 27px;
+      color: #fff;
+    }
+
+    .wa-float:hover {
+      background: #3A24C4;
+      transform: scale(1.06);
+    }
+
+    /* ============ RESPONSIVE ============ */
+    @media (max-width: 1024px) {
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .trust-features {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .hero-photo {
+        left: -16px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .menu-toggle {
+        display: flex;
+      }
+
+      nav {
+        position: fixed;
+        top: 68px;
+        right: -100%;
+        width: 80%;
+        height: calc(100vh - 68px);
+        background: rgba(246, 247, 253, 0.97);
+        backdrop-filter: blur(20px);
+        flex-direction: column;
+        padding: 2rem;
+        gap: 1.6rem;
+        align-items: flex-start;
+        box-shadow: -10px 0 40px rgba(16, 20, 43, 0.12);
+        transition: right 0.3s;
+        border-left: 1px solid var(--border);
+      }
+
+      nav.active {
+        right: 0;
+      }
+
+      #home {
+        grid-template-columns: 1fr;
+        padding: 110px 6% 70px;
+      }
+
+      .hero-visual {
+        order: -1;
+        margin-bottom: 2.5rem;
+      }
+
+      .hero-photo {
+        display: none;
+      }
+
+      .shape3d {
+        top: -40px;
+        right: -10px;
+        width: 160px;
+        height: 160px;
+        opacity: 0.9;
+      }
+
+      .services-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .footer-brand p {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .footer-nav ul {
+        align-items: center;
+      }
+
+      .footer-nav,
+      .footer-connect {
+        text-align: center;
+      }
+
+      .wa-float {
+        bottom: 18px;
+        right: 18px;
+        width: 52px;
+        height: 52px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="atmosphere" aria-hidden="true">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+    <div class="blob b4"></div>
+    <div class="grain"></div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <a href="#home" aria-label="YogMahTech home">
+        <img src="./assets/logo-display.png" alt="YogMahTech Software Solutions" width="160" height="128">
+      </a>
+    </div>
+    <nav id="nav" aria-label="Primary">
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#why-us">Why Us</a>
+      <a href="#contact">Connect</a>
+      <a href="#contact" class="cta-header">Start Your Build</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-controls="nav" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <main id="main">
+  <!-- Hero Section -->
+  <section id="home" aria-labelledby="hero-heading">
+    <div class="hero-content">
+      <span class="eyebrow">Software Engineering Studio</span>
+      <h1 id="hero-heading">Where Bold Ideas Become<br><span class="grad-text">Intelligent Software</span></h1>
+      <p>YogMahTech partners with ambitious businesses to design, engineer, and scale software that performs as good
+        as it looks — from your first prototype to full production launch.</p>
+      <div class="capability-row" aria-label="Capabilities">
+        <span class="chip">Web</span>
+        <span class="chip">Mobile</span>
+        <span class="chip">Cloud</span>
+        <span class="chip">ERP</span>
+        <span class="chip">UI/UX</span>
+      </div>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn-primary">
+          Start Your Build
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <a href="#services" class="btn-secondary">See Our Services</a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="shape3d"><canvas id="hero3d" aria-hidden="true"></canvas></div>
+      <div class="dashboard glass" id="dashboard">
+        <div class="dash-head">
+          <span class="dash-eyebrow">// Project Dashboard</span>
+          <span class="dash-live"><i class="dot" aria-hidden="true"></i>Live Preview</span>
+        </div>
+        <div class="dash-ring">
+          <svg class="ring-svg" viewBox="0 0 148 148" aria-hidden="true">
+            <defs>
+              <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#4A32E8"/>
+                <stop offset="55%" stop-color="#17B4FF"/>
+                <stop offset="100%" stop-color="#FF5FA8"/>
+              </linearGradient>
+            </defs>
+            <circle class="ring-track" cx="74" cy="74" r="58"/>
+            <circle class="ring-progress" cx="74" cy="74" r="58"/>
+          </svg>
+          <div class="dash-ring-label">
+            <strong>92%</strong>
+            <span>Launch Ready</span>
+          </div>
+        </div>
+        <div class="dash-chips">
+          <span class="chip">Web</span>
+          <span class="chip">Mobile</span>
+          <span class="chip">Cloud</span>
+          <span class="chip">ERP</span>
+        </div>
+        <div class="dash-bars" aria-hidden="true">
+          <i style="--h:38%; --i:0"></i>
+          <i style="--h:62%; --i:1"></i>
+          <i style="--h:48%; --i:2"></i>
+          <i style="--h:80%; --i:3"></i>
+          <i style="--h:58%; --i:4"></i>
+          <i style="--h:92%; --i:5"></i>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="./assets/og-image.jpg" alt="YogMahTech team collaborating on a software project" width="600" height="400" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" aria-labelledby="services-heading">
+    <div class="section-header reveal">
+      <span class="eyebrow">What We Build</span>
+      <h2 id="services-heading">Every Layer of Software, Under One Roof</h2>
+      <p>From first prototype to full-scale product — design, engineering, and strategy working together.</p>
+    </div>
+    <div class="services-grid">
+      <article class="service-card glass shine reveal" style="--reveal-delay:0ms">
+        <div class="ph"><img src="./assets/progresivewebapp.jpeg" alt="Progressive web app interface on a laptop" width="640" height="400" loading="lazy"></div>
+        <div class="service-content">
+          <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg></span>
+          <span class="chip" style="margin-bottom:0.8rem;">Web</span>
+          <h3>Progressive Web Apps</h3>
+          <p>Lightning-fast web apps that install like native apps, load instantly, and keep working even when the
+            connection doesn't.</p>
+        </div>
+      </article>
+      <article class="service-card glass shine reveal" style="--reveal-delay:80ms">
+        <div class="ph"><img src="./assets/softwaredevelopment.jpeg" alt="Custom software development workspace" width="640" height="400" loading="lazy"></div>
+        <div class="service-content">
+          <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="8 5 3 12 8 19"/><polyline points="16 5 21 12 16 19"/></svg></span>
+          <span class="chip" style="margin-bottom:0.8rem;">Core</span>
+          <h3>Software Development</h3>
+          <p>Custom-engineered platforms built on modern, scalable architecture — designed to grow as fast as your
+            business does.</p>
+        </div>
+      </article>
+      <article class="service-card glass shine reveal" style="--reveal-delay:160ms">
+        <div class="ph"><img src="./assets/consultant.jpg" alt="IT consulting discussion" width="640" height="400" loading="lazy"></div>
+        <div class="service-content">
+          <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polygon points="15 9 13 13 9 15 11 11 15 9"/></svg></span>
+          <span class="chip" style="margin-bottom:0.8rem;">Strategy</span>
+          <h3>IT Consulting</h3>
+          <p>Straight-talking technology guidance that cuts through complexity and turns your IT into a genuine
+            competitive edge.</p>
+        </div>
+      </article>
+      <article class="service-card glass shine reveal" style="--reveal-delay:240ms">
+        <div class="ph"><img src="./assets/mobileapp.jpeg" alt="Mobile app screens on a smartphone" width="640" height="400" loading="lazy"></div>
+        <div class="service-content">
+          <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><line x1="11" y1="18" x2="13" y2="18"/></svg></span>
+          <span class="chip" style="margin-bottom:0.8rem;">Mobile</span>
+          <h3>Mobile App Development</h3>
+          <p>Native and cross-platform apps engineered for speed, stability, and the kind of experience users
+            actually stick around for.</p>
+        </div>
+      </article>
+      <article class="service-card glass shine reveal" style="--reveal-delay:320ms">
+        <div class="ph"><img src="./assets/uiuxdesign.jpeg" alt="UI and UX design wireframes" width="640" height="400" loading="lazy"></div>
+        <div class="service-content">
+          <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></span>
+          <span class="chip" style="margin-bottom:0.8rem;">Design</span>
+          <h3>UI/UX Design</h3>
+          <p>Interfaces designed around real user behavior — intuitive, on-brand, and built to convert visitors into
+            customers.</p>
+        </div>
+      </article>
+      <article class="service-card glass shine reveal" style="--reveal-delay:400ms">
+        <div class="ph"><img src="./assets/erpsolution.jpeg" alt="Custom ERP system dashboard modules" width="640" height="400" loading="lazy"></div>
+        <div class="service-content">
+          <span class="service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span>
+          <span class="chip" style="margin-bottom:0.8rem;">Enterprise</span>
+          <h3>Custom ERP Solutions</h3>
+          <p>One connected system for your entire operation, built around how your business actually works — not the
+            other way around.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Why Us Section -->
+  <section id="why-us" aria-labelledby="why-heading">
+    <div class="why-us-container">
+      <div class="why-us-content reveal">
+        <span class="eyebrow">Why YogMahTech</span>
+        <h2 id="why-heading">Engineered on Trust. Delivered with Precision.</h2>
+        <p>
+          Trust isn't a feature we bolt on — it's the foundation. At YogMahTech, we don't just ship software, we
+          build long-term partnerships rooted in transparency, security, and results that speak for themselves.
+        </p>
+        <p>
+          Every project is safeguarded with industry-standard security practices, engineered with precision, and
+          delivered on time. Backed by a dedicated engineering team, we build technology your business can actually
+          depend on.
+        </p>
+      </div>
+
+      <div class="trust-features">
+        <div class="trust-card glass shine reveal" style="--reveal-delay:0ms">
+          <span class="trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span>
+          <span class="chip">Security</span>
+          <h3>Secure &amp; Safe</h3>
+          <p>Bank-level encryption and security protocols to protect your data and applications at every layer.</p>
+        </div>
+        <div class="trust-card glass shine reveal" style="--reveal-delay:100ms">
+          <span class="trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V5l-8-3z"/><polyline points="9 12 11 14 15 10"/></svg></span>
+          <span class="chip">Partnership</span>
+          <h3>Trusted Partner</h3>
+          <p>A proven track record delivering successful projects for businesses of every size, across every
+            industry we serve.</p>
+        </div>
+        <div class="trust-card glass shine reveal" style="--reveal-delay:200ms">
+          <span class="trust-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 16 14"/></svg></span>
+          <span class="chip">Delivery</span>
+          <h3>Reliable Delivery</h3>
+          <p>We ship on time, every time — backed by continuous support and maintenance long after launch.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" aria-labelledby="contact-heading">
+    <div class="contact-header reveal">
+      <span class="eyebrow">Let's Connect</span>
+      <h2 id="contact-heading">Ready to Build Something Great?</h2>
+      <p>Tell us about your project — our team is ready to help you bring it to life.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card glass shine reveal" style="--reveal-delay:0ms">
+        <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><polyline points="3 7 12 13 21 7"/></svg></span>
+        <h3>Email Us</h3>
+        <p><a href="mailto:yogmahtech@gmail.com">yogmahtech@gmail.com</a></p>
+      </div>
+      <div class="contact-card glass shine reveal" style="--reveal-delay:80ms">
+        <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+        <h3>Call Us</h3>
+        <p><a href="tel:+919173190720">+91 91731 90720</a></p>
+      </div>
+      <div class="contact-card glass shine reveal" style="--reveal-delay:160ms">
+        <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span>
+        <h3>WhatsApp</h3>
+        <p><a href="https://wa.me/9173190720" rel="noopener noreferrer">Chat on WhatsApp</a></p>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="logo">
+          <a href="#home" aria-label="YogMahTech home">
+            <img src="./assets/logo-display.png" alt="YogMahTech Software Solutions" width="160" height="128">
+          </a>
+        </div>
+        <p class="brand-name">YogMahTech Software Solutions</p>
+        <p>We design, engineer, and ship modern software — from progressive web apps to enterprise systems — for
+          businesses ready to build what's next. Your technology partner, from the first line of code to launch and
+          beyond.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <p class="footer-heading">Explore</p>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Our services</a></li>
+          <li><a href="#why-us">Why YogMahTech</a></li>
+          <li><a href="#contact">Contact us</a></li>
+        </ul>
+      </nav>
+      <div class="footer-connect">
+        <p class="footer-heading">Connect</p>
+        <p><a href="mailto:yogmahtech@gmail.com">yogmahtech@gmail.com</a></p>
+        <p><a href="tel:+919173190720">+91 91731 90720</a></p>
+        <p><a href="https://wa.me/9173190720" rel="noopener noreferrer">WhatsApp chat</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 YogMahTech Software Solutions. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/9173190720" class="wa-float" aria-label="Chat on WhatsApp" target="_blank" rel="noopener noreferrer">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+  </a>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" integrity="sha512-dLxUelApnYxpLt6K2iomGngnHO83iUvZytA3YjDUCjT0HDOHKXnVYdf3hU4JjM8uEhxf9nD1/ey98U3t2vZ0qQ==" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
+  <script>
+    // Richer hero crystal: denser mesh, accent orb, pointer parallax, rim lighting.
+    // Boots after deferred three.js loads (window load). Fails silently without WebGL.
+    (function () {
+      let started = false;
+      function boot() {
+        if (started) return;
+        const canvas = document.getElementById('hero3d');
+        if (!canvas || typeof THREE === 'undefined') return;
+        started = true;
+
+        let renderer;
+        try {
+          renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true, powerPreference: 'high-performance' });
+        } catch (e) { return; }
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+        renderer.setClearColor(0x000000, 0);
+
+        const scene = new THREE.Scene();
+        const camera = new THREE.PerspectiveCamera(42, 1, 0.1, 100);
+        camera.position.set(0, 0, 6.2);
+
+        const root = new THREE.Group();
+        scene.add(root);
+
+        function resize() {
+          const box = canvas.parentElement.getBoundingClientRect();
+          const s = Math.max(box.width, 1);
+          renderer.setSize(s, s, false);
+          camera.aspect = 1;
+          camera.updateProjectionMatrix();
+        }
+
+        function paintVertexColors(geometry, yMin, yMax) {
+          const pos = geometry.attributes.position;
+          const cViolet = new THREE.Color('#4A32E8');
+          const cAzure = new THREE.Color('#17B4FF');
+          const cPink = new THREE.Color('#FF5FA8');
+          const colors = [];
+          const span = yMax - yMin || 1;
+          for (let i = 0; i < pos.count; i++) {
+            const t = (pos.getY(i) - yMin) / span;
+            const c = t < 0.5 ? cViolet.clone().lerp(cAzure, t * 2) : cAzure.clone().lerp(cPink, (t - 0.5) * 2);
+            colors.push(c.r, c.g, c.b);
+          }
+          geometry.setAttribute('color', new THREE.Float32BufferAttribute(colors, 3));
+        }
+
+        const geometry = new THREE.IcosahedronGeometry(1.85, 1);
+        paintVertexColors(geometry, -1.85, 1.85);
+
+        const material = new THREE.MeshStandardMaterial({
+          vertexColors: true,
+          flatShading: true,
+          roughness: 0.22,
+          metalness: 0.28,
+          transparent: true,
+          opacity: 0.96
+        });
+
+        const crystal = new THREE.Mesh(geometry, material);
+        root.add(crystal);
+
+        const edges = new THREE.LineSegments(
+          new THREE.EdgesGeometry(geometry),
+          new THREE.LineBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.38 })
+        );
+        crystal.add(edges);
+
+        const accentGeo = new THREE.OctahedronGeometry(0.42, 0);
+        paintVertexColors(accentGeo, -0.42, 0.42);
+        const accent = new THREE.Mesh(
+          accentGeo,
+          new THREE.MeshStandardMaterial({
+            vertexColors: true,
+            flatShading: true,
+            roughness: 0.35,
+            metalness: 0.15,
+            transparent: true,
+            opacity: 0.85
+          })
+        );
+        accent.position.set(1.55, -0.85, 0.9);
+        root.add(accent);
+
+        scene.add(new THREE.AmbientLight(0xffffff, 0.62));
+        const key = new THREE.DirectionalLight(0xffffff, 1.05);
+        key.position.set(3.2, 4.2, 5);
+        scene.add(key);
+        const fill = new THREE.DirectionalLight(0x9db4ff, 0.55);
+        fill.position.set(-4, -2, -3);
+        scene.add(fill);
+        const rim = new THREE.PointLight(0xff5fa8, 0.65, 12);
+        rim.position.set(-2.2, 1.6, 3.2);
+        scene.add(rim);
+        const rim2 = new THREE.PointLight(0x17b4ff, 0.45, 10);
+        rim2.position.set(2.4, -1.2, 2.5);
+        scene.add(rim2);
+
+        resize();
+        window.addEventListener('resize', resize);
+
+        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        crystal.rotation.set(0.35, 0.55, 0.08);
+
+        let t = 0;
+        let targetPX = 0;
+        let targetPY = 0;
+        let curPX = 0;
+        let curPY = 0;
+        let visible = true;
+
+        if (!reduceMotion) {
+          window.addEventListener('pointermove', (e) => {
+            const nx = (e.clientX / window.innerWidth) * 2 - 1;
+            const ny = (e.clientY / window.innerHeight) * 2 - 1;
+            targetPX = nx * 0.35;
+            targetPY = ny * 0.22;
+          }, { passive: true });
+        }
+
+        const visIO = new IntersectionObserver((entries) => {
+          visible = entries.some((entry) => entry.isIntersecting);
+        }, { threshold: 0.05 });
+        visIO.observe(canvas);
+
+        function animate() {
+          requestAnimationFrame(animate);
+          if (!visible) return;
+          if (!reduceMotion) {
+            t += 0.008;
+            crystal.rotation.y += 0.0052;
+            crystal.rotation.x += 0.002;
+            crystal.position.y = Math.sin(t) * 0.14;
+            accent.rotation.y -= 0.012;
+            accent.rotation.z += 0.008;
+            accent.position.y = -0.85 + Math.sin(t * 1.4) * 0.1;
+            curPX += (targetPX - curPX) * 0.06;
+            curPY += (targetPY - curPY) * 0.06;
+            root.rotation.y = curPX;
+            root.rotation.x = curPY;
+          }
+          renderer.render(scene, camera);
+        }
+        animate();
+      }
+
+      if (document.readyState === 'complete') {
+        boot();
+      } else {
+        window.addEventListener('load', boot);
+      }
+    })();
+  </script>
+  <script>
+    document.documentElement.classList.add('js');
+
+    const nav = document.getElementById('nav');
+    const menuToggle = document.querySelector('.menu-toggle');
+
+    function setMenuOpen(open) {
+      nav.classList.toggle('active', open);
+      if (menuToggle) menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+
+    if (menuToggle) {
+      menuToggle.addEventListener('click', () => {
+        setMenuOpen(!nav.classList.contains('active'));
+      });
+    }
+
+    document.querySelectorAll('#nav a').forEach(link => {
+      link.addEventListener('click', () => setMenuOpen(false));
+    });
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        const href = this.getAttribute('href');
+        if (!href || href === '#') return;
+        const target = document.querySelector(href);
+        if (!target) return;
+        e.preventDefault();
+        const offset = 74;
+        const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - offset;
+        window.scrollTo({
+          top: targetPosition,
+          behavior: 'smooth'
+        });
+      });
+    });
+
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in-view');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    const dashboard = document.getElementById('dashboard');
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (dashboard && !reduceMotion) {
+      dashboard.addEventListener('mousemove', (e) => {
+        const rect = dashboard.getBoundingClientRect();
+        const x = (e.clientX - rect.left) / rect.width - 0.5;
+        const y = (e.clientY - rect.top) / rect.height - 0.5;
+        dashboard.style.transform = `perspective(900px) rotateY(${x * 10}deg) rotateX(${-y * 10}deg) translateY(-2px)`;
+      });
+      dashboard.addEventListener('mouseleave', () => {
+        dashboard.style.transform = 'perspective(900px) rotateY(0deg) rotateX(0deg)';
+      });
+    }
+  </script>
+</body>
+
+</html>
